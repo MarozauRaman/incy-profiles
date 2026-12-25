@@ -1,0 +1,41 @@
+{
+ "Name": "Cursor and Grok",
+ "GlobalProxy": "false",
+ "LastUpdated": "1798183433",
+ "RemoteDNSType": "DoH",
+ "RemoteDNSDomain": "https://cloudflare-dns.com/dns-query",
+ "RemoteDNSIP": "1.1.1.1",
+ "DomesticDNSType": "DoU",
+ "DomesticDNSIP": "8.8.8.8",
+ "DnsHosts": {
+  "cloudflare-dns.com": "1.1.1.1"
+ },
+ "DomainStrategy": "AsIs",
+ "FakeDNS": "false",
+ "DirectSites": [],
+ "DirectIp": [
+  "10.0.0.0/8",
+  "172.16.0.0/12",
+  "192.168.0.0/16",
+  "169.254.0.0/16",
+  "224.0.0.0/4",
+  "255.255.255.255"
+ ],
+ "ProxySites": [
+  "domain:cursor.com",
+  "domain:cursor.sh",
+  "domain:cursor-cdn.com",
+  "domain:cursorapi.com",
+  "domain:cursorvm.com",
+  "domain:grok.com",
+  "domain:grokusercontent.com",
+  "domain:grokbot.com",
+  "domain:grokipedia.com",
+  "domain:x.ai",
+  "domain:spacex.ai",
+  "domain:spacexsi.com"
+ ],
+ "ProxyIp": [],
+ "BlockSites": [],
+ "BlockIp": []
+}
